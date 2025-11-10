@@ -1,0 +1,5 @@
+{
+  "name": "Song Cover Generator API",
+  "description": "An application that generates song cover art based on user inputs, designed to look and feel like an API interface.",
+  "requestFramePermissions": []
+}
